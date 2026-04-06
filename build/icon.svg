@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E63946"/>
+      <stop offset="100%" style="stop-color:#C62F3B"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <circle cx="128" cy="128" r="120" fill="url(#bgGrad)"/>
+  <!-- Phone Icon -->
+  <rect x="88" y="48" width="80" height="140" rx="12" ry="12" fill="white" stroke="white" stroke-width="4"/>
+  <rect x="96" y="60" width="64" height="100" rx="4" ry="4" fill="#E63946"/>
+  <circle cx="128" cy="172" r="8" fill="white"/>
+  <rect x="108" y="52" width="40" height="4" rx="2" ry="2" fill="white"/>
+  <!-- Sim Card -->
+  <rect x="104" y="70" width="48" height="28" rx="4" ry="4" fill="white" fill-opacity="0.9"/>
+  <rect x="112" y="76" width="32" height="16" rx="2" ry="2" fill="#E63946"/>
+  <!-- K Letter -->
+  <text x="128" y="138" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">K</text>
+  <!-- Shine Effect -->
+  <ellipse cx="100" cy="80" rx="30" ry="15" fill="white" fill-opacity="0.15"/>
+</svg>

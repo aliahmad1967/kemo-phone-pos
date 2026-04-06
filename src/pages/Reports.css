@@ -1,0 +1,281 @@
+.reports-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reports-page .page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.reports-page .page-title {
+  margin: 0;
+}
+
+.date-filter {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.date-inputs {
+  display: flex;
+  gap: 16px;
+}
+
+.date-inputs .input-group {
+  margin: 0;
+}
+
+.report-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.report-content .stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.report-content .stat-card {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.report-content .stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.report-content .stat-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.report-content .stat-card:nth-child(1) .stat-icon {
+  background: rgba(230, 57, 70, 0.1);
+  color: var(--primary-red);
+}
+
+.report-content .stat-card:nth-child(2) .stat-icon {
+  background: rgba(0, 102, 204, 0.1);
+  color: var(--primary-blue);
+}
+
+.report-content .stat-card:nth-child(3) .stat-icon {
+  background: rgba(39, 174, 96, 0.1);
+  color: var(--success);
+}
+
+.report-content .stat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.report-content .stat-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.report-content .stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.payment-breakdown .payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.payment-method {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.method-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.method-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.method-percent {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.method-bar {
+  height: 8px;
+  background: var(--bg-light);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 500ms ease;
+}
+
+.bar-fill.cash {
+  background: var(--success);
+}
+
+.bar-fill.card {
+  background: var(--primary-blue);
+}
+
+.bar-fill.bank {
+  background: var(--warning);
+}
+
+.method-amount {
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: left;
+}
+
+.top-products .products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+}
+
+.product-rank {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary-blue);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.product-item .product-name {
+  flex: 1;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.product-item .product-qty {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.product-item .product-amount {
+  font-weight: 600;
+  color: var(--primary-red);
+}
+
+.transactions-list {
+  padding: 0;
+}
+
+.transactions-list .section-title {
+  padding: 16px 20px;
+  margin: 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.transactions-list .table-container {
+  overflow-x: auto;
+}
+
+.invoice-number {
+  font-weight: 700;
+  color: var(--primary-blue);
+  font-family: monospace;
+}
+
+.amount-cell {
+  font-weight: 700;
+  color: var(--primary-red);
+}
+
+@media (max-width: 1024px) {
+  .report-content .stats-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .date-filter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .date-inputs {
+    flex-direction: column;
+  }
+  
+  .date-inputs .input-group {
+    margin-bottom: 16px;
+  }
+  
+  .date-filter .btn {
+    width: 100%;
+  }
+}
+
+@media print {
+  .page-header .btn,
+  .date-filter {
+    display: none;
+  }
+  
+  .report-content .stat-card,
+  .report-grid .card,
+  .transactions-list {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
